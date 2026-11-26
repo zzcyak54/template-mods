@@ -1,17 +1,68 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "5.11.2",
 	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
+	"version": "v1.0.1",
+	"id": "gemini.neon_wave_trail",
+	"name": "NeonWave Trail",
+	"developer": "Gemini AI",
+	"description": "Full customization for your wave trail: thickness, solid mode, and smooth rainbow colors.",
+	"tags": [
+		"customization",
+		"gameplay",
+		"visual"
+	],
+	"settings": {
+		"enabled": {
+			"name": "Enable Mod",
+			"description": "Enables custom wave trail modifications.",
+			"type": "bool",
+			"default": true
+		},
+		"solid-trail": {
+			"name": "Solid Trail",
+			"description": "Disables wave trail pulsing and scaling with the music.",
+			"type": "bool",
+			"default": true
+		},
+		"trail-size": {
+			"name": "Trail Thickness",
+			"description": "Adjusts the width of the wave trail (default is 1.0).",
+			"type": "float",
+			"default": 1.5,
+			"min": 0.2,
+			"max": 5.0,
+			"control": {
+				"slider": true,
+				"arrows": true,
+				"input": true,
+				"slider-step": 0.1
+			}
+		},
+		"rainbow-mode": {
+			"name": "Rainbow Trail",
+			"description": "Smoothly cycles the wave trail through rainbow colors.",
+			"type": "bool",
+			"default": false
+		},
+		"rainbow-speed": {
+			"name": "Rainbow Speed",
+			"description": "Controls how fast the rainbow colors change.",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.1,
+			"max": 5.0,
+			"control": {
+				"slider": true,
+				"arrows": true,
+				"input": true,
+				"slider-step": 0.1
+			}
+		}
 	}
 }
+"
