@@ -16,11 +16,10 @@ jobs:
         uses: geode-sdk/build-geode-mod@main
         with:
           target: Android64
-          path: default
+          root: default
 
       - name: Upload mod artifact
         uses: actions/upload-artifact@v4
         with:
           name: NeonWave-Trail-Android64
           path: ${{ steps.build.outputs.build-output }}
-          
